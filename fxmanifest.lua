@@ -16,7 +16,7 @@ shared_scripts {
 }
 
 server_scripts {
-    'version_check.lua',
+    'server/sv-version.lua',
     'server.lua',
 }
 
