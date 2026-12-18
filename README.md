@@ -1,28 +1,18 @@
-# Optimized FiveM Helicam
+# filo_helicam
 
-A highly refactored and performance-optimized version of the original **FiveM-Helicam** script. This version focuses on reducing CPU usage (ms) and cleaning up the codebase.
+A rewrite of [FiveM-Helicam](https://github.com/Zerofour04/FiveM-Helicam) that uses ox_lib to cut idle client usage. The nested loops are gone and the camera logic is shorter. It runs on current FXServer builds.
 
-## Key Improvements
-* **Performance:** Reduced idle client-side usage significantly through usage of ox_lib.
-* **Refactored Code:** Cleaned up nested loops and streamlined the camera logic.
-* **Compatibility:** Fully compatible with the latest FXServer versions.
+## Installation
 
-## 🛠 Installation
-
-1. **Download** the latest version or clone the repository.
-2. **Move** the folder into your server's `resources` directory.
-3. **Add** the following to your `server.cfg`:
+1. Put the folder in your server's `resources` directory.
+2. Add it to `server.cfg`:
 
 ```cfg
 ensure filo_helicam
 ```
 
-## Credits & Acknowledgments
-This resource is a heavily optimized and modified version of the [FiveM-Helicam](https://github.com/Zerofour04/FiveM-Helicam) script by **Zerofour04**.
-
-* **Original Concept & Base Code:** [Zerofour04](https://github.com/Zerofour04)
-* **Original Contributors:** mraes & rjross2013
-* **Optimizations & Refactoring:** [filo studios.](https://github.com/blamefilo)
+## Credits
+Based on [FiveM-Helicam](https://github.com/Zerofour04/FiveM-Helicam) by [Zerofour04](https://github.com/Zerofour04), with contributions from mraes and rjross2013. Optimised and refactored by [Filo Scripts](https://github.com/blamefilo).
 
 ## License
-This project is licensed under the MIT License. You are free to modify and share this code, provided that the original credit remains intact.
+MIT. You may modify and share the code as long as the original credit stays.
